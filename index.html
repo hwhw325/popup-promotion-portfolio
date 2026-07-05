@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON PULSE | 홍대 팝업스토어</title>
+    <meta name="description" content="홍대에서 펼쳐지는 사이버-스트리트 패션의 정점, NEON PULSE 팝업스토어에 초대합니다.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body class="noise-active">
+    <!-- Noise & Decorative Elements -->
+    <div class="noise-overlay"></div>
+    <div class="floating-elements">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    <header id="navbar">
+        <div class="logo">NEON PULSE</div>
+        <nav>
+            <a href="#concept">CONCEPT</a>
+            <a href="#experience">EXPERIENCE</a>
+            <a href="#location">LOCATION</a>
+            <button class="cta-mini" onclick="document.getElementById('rsvp').scrollIntoView()">RSVP</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <span class="badge">HONGDAE LIMITED</span>
+                <h1 class="glitch" data-text="NEON PULSE">NEON PULSE</h1>
+                <div id="countdown" class="hero-countdown">
+                    <div class="timer-item">
+                        <span id="days">00</span>
+                        <label>DAYS</label>
+                    </div>
+                    <div class="timer-item">
+                        <span id="hours">00</span>
+                        <label>HOURS</label>
+                    </div>
+                    <div class="timer-item">
+                        <span id="mins">00</span>
+                        <label>MINS</label>
+                    </div>
+                    <div class="timer-item">
+                        <span id="secs">00</span>
+                        <label>SECS</label>
+                    </div>
+                </div>
+                <p class="tagline">디지털 노이즈와 스트릿 감성의 충돌, <br>새로운 차원의 팝업스토어</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="document.getElementById('rsvp').scrollIntoView()">지금 예약하기</button>
+                    <button class="btn-secondary" onclick="document.getElementById('concept').scrollIntoView()">자세히 보기</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="neon-circle"></div>
+            </div>
+        </section>
+
+        <!-- Brand Ticker -->
+        <div class="ticker">
+            <div class="ticker-wrapper">
+                <div class="ticker-item">LIMITED DROP</div>
+                <div class="ticker-item">NEON PULSE</div>
+                <div class="ticker-item">HONGDAE 2026</div>
+                <div class="ticker-item">CYBER STREET</div>
+                <div class="ticker-item">NOISE COLLECTION</div>
+                <div class="ticker-item">LIMITED DROP</div>
+                <div class="ticker-item">NEON PULSE</div>
+                <div class="ticker-item">HONGDAE 2026</div>
+                <div class="ticker-item">CYBER STREET</div>
+                <div class="ticker-item">NOISE COLLECTION</div>
+            </div>
+        </div>
+
+        <!-- Concept Section -->
+        <section id="concept" class="reveal">
+            <div class="container">
+                <h2 class="section-title">CONCEPT</h2>
+                <div class="concept-grid">
+                    <div class="concept-text">
+                        <h3>Cybernetic Streetwear</h3>
+                        <p>NEON PULSE는 도시의 소음과 디지털 코드를 패션으로 재해석한 프로젝트입니다. 홍대의 자유로운 거리 문화와 사이버펑크 무드가 결합된 독창적인 컬렉션을 만나보세요.</p>
+                    </div>
+                    <div class="concept-image">
+                        <img src="assets/concept.png" alt="Concept Visual" id="img-concept">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="reveal">
+            <div class="container">
+                <h2 class="section-title">EXPERIENCE</h2>
+                <div class="zones">
+                    <div class="zone-card">
+                        <span class="zone-tag">ZONE 01</span>
+                        <img src="assets/experience.png" alt="Neon Alley" class="zone-preview">
+                        <h4>NEON ALLEY</h4>
+                        <p>홍대의 골목길을 디지털 미디어 아트로 재현한 포토존</p>
+                    </div>
+                    <div class="zone-card highlight">
+                        <span class="zone-tag">ZONE 02</span>
+                        <img src="assets/experience.png" alt="Cyber Lab" class="zone-preview">
+                        <h4>CYBER LAB</h4>
+                        <p>커스텀 네온 파이핑과 패치를 부착해볼 수 있는 체험 공간</p>
+                    </div>
+                    <div class="zone-card">
+                        <span class="zone-tag">ZONE 03</span>
+                        <img src="assets/experience.png" alt="Sound Matrix" class="zone-preview">
+                        <h4>SOUND MATRIX</h4>
+                        <p>사이버펑크 무드의 일렉트로닉 DJ 라이브 스테이지</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Merch Showcase Section -->
+        <section id="merch" class="reveal">
+            <div class="container">
+                <h2 class="section-title">LIMITED MERCH</h2>
+                <div class="merch-grid">
+                    <div class="merch-card">
+                        <div class="merch-img">
+                            <img src="assets/merch-hoodie.png" alt="Neon Hoodie">
+                            <span class="merch-badge">ONLY 50</span>
+                        </div>
+                        <div class="merch-info">
+                            <h4>PULSE HOODIE v1.0</h4>
+                            <p class="price">129,000 KRW</p>
+                            <p class="desc">반사 소재와 네온 파이핑이 적용된 하이엔드 후디</p>
+                        </div>
+                    </div>
+                    <div class="merch-card">
+                        <div class="merch-img">
+                            <img src="assets/merch-sneakers.png" alt="Cyber Sneakers">
+                        </div>
+                        <div class="merch-info">
+                            <h4>NOISE SNEAKERS</h4>
+                            <p class="price">249,000 KRW</p>
+                            <p class="desc">비대칭 솔과 디지털 프린팅이 결합된 실루엣</p>
+                        </div>
+                    </div>
+                    <div class="merch-card">
+                        <div class="merch-img">
+                            <img src="assets/merch-cap.png" alt="Cyber Cap">
+                        </div>
+                        <div class="merch-info">
+                            <h4>CAPSULE CAP</h4>
+                            <p class="price">45,000 KRW</p>
+                            <p class="desc">탈부착 가능한 LED 패치가 포함된 볼캡</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="reveal">
+            <div class="container">
+                <h2 class="section-title">FAQ</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">입장 시 예약이 필수인가요? <span class="icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>네, 현장의 쾌적한 관람을 위해 사전 예약제로 운영됩니다. RSVP 섹션에서 예약 상태를 확인해 주세요.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">주차가 가능한가요? <span class="icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>건물 내 주차 공간이 협소하므로 가급적 대중교통 이용을 권장합니다. 인근 공영 주차장을 이용해 주세요.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">굿즈 구매 제한이 있나요? <span class="icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>한정판 제품의 경우 1인당 품목별 1개씩만 구매 가능합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location" class="reveal">
+            <div class="container">
+                <div class="location-box">
+                    <div class="info">
+                        <h2 class="section-title">LOCATION</h2>
+                        <p class="addr">HONGDAE DISTRICT, NEON BLOCK 7 (H-PLAZA B1)</p>
+                        <p class="time">2026.05.01 - 05.14 | 12:00 - 21:00</p>
+                    </div>
+                    <div class="map-placeholder">
+                        <img src="assets/map.png" alt="Map Vibe" id="img-map">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section id="rsvp" class="reveal">
+            <div class="container">
+                <div class="rsvp-card">
+                    <h2>JOIN THE PULSE</h2>
+                    <p>한정된 인원만 입장 가능한 프리미엄 세션에 예약하세요.</p>
+                    <form id="rsvp-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="성함" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="연락처" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>방문 날짜 선택</option>
+                                <option>5월 1일 (금)</option>
+                                <option>5월 2일 (토)</option>
+                                <option>5월 3일 (일)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary full">예약 확정하기</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 NEON PULSE. ALL RIGHTS RESERVED.</p>
+            <div class="socials">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">TIKTOK</a>
+                <a href="#">TWITTER</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
